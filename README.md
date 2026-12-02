@@ -75,4 +75,6 @@ If this repo helped you and you are using it in your work consider citing it as 
 
 
 ## Related repo
+[Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - English and Chinese robotics and embodied AI resource guide.
+
 [awesome-humanoid-learning](https://github.com/jonyzhang2023/awesome-humanoid-learning?tab=readme-ov-file)
